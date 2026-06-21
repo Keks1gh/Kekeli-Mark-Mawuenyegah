@@ -1,0 +1,6 @@
+{
+  "name": "E&P IT Help Desk",
+  "description": "An interactive, unified IT Help Desk and Support ticketing platform equipped with full ticket tracking, visual analytics, dynamic management states, and an AI-powered technical troubleshooter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

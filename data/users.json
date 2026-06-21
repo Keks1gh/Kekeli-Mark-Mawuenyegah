@@ -1,0 +1,90 @@
+[
+  {
+    "id": "usr-admin-dummy",
+    "name": "Dummy Admin",
+    "email": "dummy.admin@enterprise.io",
+    "role": "ADMIN",
+    "department": "IT Security & Administration",
+    "site": "Tarkwa"
+  },
+  {
+    "id": "usr-manager-dummy",
+    "name": "Dummy IT Manager",
+    "email": "dummy.manager@enterprise.io",
+    "role": "IT_MANAGER",
+    "department": "IT Services Management",
+    "site": "Tarkwa"
+  },
+  {
+    "id": "usr-agent-dummy",
+    "name": "Dummy Support Agent",
+    "email": "dummy.agent@enterprise.io",
+    "role": "SUPPORT_AGENT",
+    "department": "L2 Service Desk",
+    "site": "Tarkwa"
+  },
+  {
+    "id": "usr-employee-dummy",
+    "name": "Dummy Employee",
+    "email": "dummy.employee@enterprise.io",
+    "role": "EMPLOYEE",
+    "department": "Human Resources",
+    "site": "Tarkwa"
+  },
+  {
+    "id": "usr-1",
+    "name": "Alex Mercer",
+    "email": "alex.mercer@admin.enterprise.io",
+    "role": "ADMIN",
+    "department": "IT Security & DevOps",
+    "site": "Tarkwa"
+  },
+  {
+    "id": "usr-2",
+    "name": "Sarah Jenkins",
+    "email": "sarah.j@it.enterprise.io",
+    "role": "IT_MANAGER",
+    "department": "IT Infrastructure Management",
+    "site": "Tarkwa"
+  },
+  {
+    "id": "usr-3",
+    "name": "John Miller",
+    "email": "john.m@it.enterprise.io",
+    "role": "SUPPORT_AGENT",
+    "department": "Technical Operations",
+    "site": "Tarkwa"
+  },
+  {
+    "id": "usr-4",
+    "name": "David Croft",
+    "email": "david.c@it.enterprise.io",
+    "role": "SUPPORT_AGENT",
+    "department": "Cloud Authorization & Access",
+    "site": "Tarkwa"
+  },
+  {
+    "id": "usr-5",
+    "name": "Jane Doe",
+    "email": "jane.doe@enterprise.io",
+    "role": "EMPLOYEE",
+    "department": "Engineering",
+    "site": "Tarkwa"
+  },
+  {
+    "id": "usr-6",
+    "name": "Mark Chen",
+    "email": "mark.chen@enterprise.io",
+    "role": "EMPLOYEE",
+    "department": "Quality Assurance",
+    "site": "Tarkwa"
+  },
+  {
+    "id": "usr-7",
+    "name": "Arthur Pendelton",
+    "email": "arthur.p@enterprise.io",
+    "role": "EMPLOYEE",
+    "department": "Design Studio",
+    "site": "Tarkwa"
+  }
+]
